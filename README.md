@@ -1,4 +1,3 @@
-````md
 # Temporal VR Exposure-State Classification Using Gaze Dynamics
 
 ## Overview
@@ -341,6 +340,3 @@ This project demonstrates that temporal gaze dynamics contain distinguishable be
 Using leakage-aware deep learning methods, participant-wise validation, explainability analysis, and non-overlapping temporal modeling, the framework achieved strong and scientifically defensible performance while maintaining practical deployment potential.
 
 The resulting system provides a scalable foundation for future behavioral VR monitoring and gaze-based temporal analysis research.
-
-```
-```
